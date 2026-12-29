@@ -1,6 +1,6 @@
 cask "clipbridge" do
-  version "0.1.2"
-  sha256 "d3359891e267fb659b67add04c31ba952a68bf4de4af3bdb9f0356f3aa5152ea"
+  version "0.1.3"
+  sha256 "292344fb6b59170743767cc521d33258b67cd3d99d9da50b49eeac61731af997"
 
   url "https://github.com/Launch-Bit/clipbridge/releases/download/v#{version}/ClipBridge.zip"
   name "ClipBridge"
