@@ -1,8 +1,8 @@
 cask "clipbridge" do
-  version "0.1.1"
-  sha256 "08f13f49498c753b214988cdfd8e6c484e89cb1b256534c44390ffb90eac85aa"
+  version "0.1.2"
+  sha256 "d3359891e267fb659b67add04c31ba952a68bf4de4af3bdb9f0356f3aa5152ea"
 
-  url "https://github.com/Launch-Bit/clipbridge/raw/7f60eaf4facf0e9dcd3b67b0b1baae63a965a945/dist/ClipBridge.zip"
+  url "https://github.com/Launch-Bit/clipbridge/releases/download/v#{version}/ClipBridge.zip"
   name "ClipBridge"
   desc "Clipboard sync between an Android phone and a Mac over USB"
   homepage "https://github.com/Launch-Bit/clipbridge"
